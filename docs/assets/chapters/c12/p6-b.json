@@ -1,0 +1,20 @@
+{
+  "id": "p6-b",
+  "treatment": "colour",
+  "from": "p6-b",
+  "world": "title",
+  "simulator": "/index.html",
+  "commit": "8379995f",
+  "frame": [
+    1280,
+    720
+  ],
+  "crop": {
+    "left": 57,
+    "top": 0,
+    "width": 1166,
+    "height": 720
+  },
+  "framing": null,
+  "clip": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": "p3-c",
+  "treatment": "colour",
+  "from": "p3-c",
+  "world": "rooms",
+  "simulator": "/index.html?mp=1&board=http%3A%2F%2F127.0.0.1%3A8790",
+  "commit": "8379995f",
+  "frame": [
+    1280,
+    720
+  ],
+  "crop": {
+    "left": 0,
+    "top": 30,
+    "width": 1280,
+    "height": 661
+  },
+  "framing": null,
+  "clip": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": "cover-w2",
+  "treatment": "colour",
+  "from": "cover-w2",
+  "world": "rooms",
+  "simulator": "/index.html?mp=1&board=http%3A%2F%2F127.0.0.1%3A8790",
+  "commit": "8379995f",
+  "frame": [
+    1280,
+    720
+  ],
+  "crop": {
+    "left": 342,
+    "top": 0,
+    "width": 597,
+    "height": 720
+  },
+  "framing": null,
+  "clip": null
+}

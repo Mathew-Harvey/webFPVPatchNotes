@@ -1,0 +1,20 @@
+{
+  "id": "p4-b",
+  "treatment": "colour",
+  "from": "p4-b",
+  "world": "rooms",
+  "simulator": "/index.html?mp=1&board=http%3A%2F%2F127.0.0.1%3A8790",
+  "commit": "8379995f",
+  "frame": [
+    1280,
+    720
+  ],
+  "crop": {
+    "left": 0,
+    "top": 13,
+    "width": 1280,
+    "height": 707
+  },
+  "framing": null,
+  "clip": null
+}

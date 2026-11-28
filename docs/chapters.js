@@ -88,7 +88,7 @@
             { k: 'letter', x: 84, y: 420, size: 96, anchor: 'start', max: 560, runs: [['FLY DECENT', 'mint']], in: 'hero' },
             { k: 'head', x: 76, y: 470, w: 520, t: 'How a browser sim got built, in the words of the pilot who built it.', in: 'hero' },
             { k: 'sub', x: 76, y: 600, w: 420, t: 'andAgainFPV', in: 'hero' },
-            { k: 'tag', x: 76, y: 680, t: 'New: Chapter 11, Thomas walks the shop', in: 'hero' },
+            { k: 'tag', x: 76, y: 680, t: 'New: Chapter 12, Update 1.0.1', in: 'hero' },
             { k: 'tag', x: 66, y: 1002, t: 'The gate', in: 'w1' },
             { k: 'letter', x: 60, y: 1342, size: 44, anchor: 'start', max: 246, runs: [['THE QUESTION', 'mint']], in: 'w1' },
             { k: 'tag', x: 372, y: 1024, t: 'The builder', in: 'w2' },
@@ -3170,12 +3170,169 @@
               id: 'b',
               fill: 'paper',
               fx: [{ k: 'focus', at: [0.5, 0.56], r: [0.46, 0.3], n: 130, alpha: 0.7 }],
-              alt: 'A panel labelled Chapter 12, with one line lettered across it: the game will keep building.'
+              alt: 'A paper panel, labelled Chapter 12, with its title lettered across it: Update 1.0.1. The next page starts it.'
             }
           ],
           words: [
             { k: 'cap', x: 70, y: 70, w: 440, t: 'Realistic physics is on for the five inch, and Thomas is waiting in his shop. Pick one and go for a fly.', in: 'a' },
             { k: 'tag', x: 80, y: 860, t: 'Chapter 12', in: 'b' },
+            { k: 'letter', x: 500, y: 1010, size: 104, rot: -3, max: 820, runs: [['UPDATE', 'mint']], in: 'b' },
+            { k: 'letter', x: 500, y: 1120, size: 104, rot: -3, max: 820, runs: [['1.0.1', 'mint']], in: 'b' },
+            { k: 'sub', x: 160, y: 1200, w: 680, t: 'Turn the page.', center: true, in: 'b' }
+          ]
+        }
+      ]
+    },
+
+    {
+      id: 'c12',
+      n: 12,
+      title: 'Update 1.0.1',
+      date: '28 November 2026',
+      sources: [
+        'Commits merged to main in the simulator (Mathew-Harvey/WebFPVSimulator) on 27 and 28 November 2026 for Update 1.0.1: c2bc011b, 5f34c65b, 31b6a1c4, c3d9ee2a, 6ea229b8, a9a955cd and 98e76288, listed in STORYBOARD.md',
+        'Frames drawn by the simulator at 8379995 for this chapter, its rooms opened on a scratch copy of the leaderboard at 1d5bb4a, listed in tools/shoot/c12.js'
+      ],
+      pages: [
+        {
+          id: 'c12-cover',
+          label: 'Cover',
+          tone: 'paper',
+          layout: ['h', 0.7, 0.022, 'hero', ['v', 1 / 3, 0.03, 'w1', ['v', 0.5, -0.03, 'w2', 'w3']]],
+          panels: [
+            { id: 'hero', art: 'c12/cover-hero', alt: 'A white five inch race gate on a grass field, seen from the racing line, a sponsor\'s mark on the face the pilot flies toward.' },
+            { id: 'w1', art: 'c12/cover-w1', alt: 'The bottom bar of a gate, seen from low down just before it.', link: 'c12-p1' },
+            { id: 'w2', art: 'c12/cover-w2', alt: 'The front page with a room open: a Back to your room panel where Multiplayer was.', link: 'c12-p4' },
+            { id: 'w3', art: 'c12/cover-w3', alt: 'A white gate standing on the grass.', link: 'c12-p2' }
+          ],
+          words: [
+            { k: 'tag', x: 74, y: 80, t: 'Chapter 12', in: 'hero' },
+            { k: 'letter', x: 74, y: 290, size: 176, anchor: 'start', max: 680, runs: [['WEB', 'cream'], ['FPV', 'sakura']], in: 'hero' },
+            { k: 'letter', x: 84, y: 400, size: 72, anchor: 'start', max: 760, runs: [['UPDATE 1.0.1', 'mint']], in: 'hero' },
+            { k: 'tag', x: 76, y: 470, t: '27 and 28 November 2026', in: 'hero' },
+            { k: 'tag', x: 66, y: 1002, t: 'The dive', in: 'w1' },
+            { k: 'letter', x: 60, y: 1342, size: 44, anchor: 'start', max: 270, runs: [['UNDER IT', 'mint']], in: 'w1' },
+            { k: 'tag', x: 372, y: 1024, t: 'The rooms', in: 'w2' },
+            { k: 'letter', x: 352, y: 1342, size: 44, anchor: 'start', max: 270, runs: [['YOUR ROOM', 'sakura']], in: 'w2' },
+            { k: 'tag', x: 700, y: 1044, t: 'The gates', in: 'w3' },
+            { k: 'letter', x: 690, y: 1342, size: 44, anchor: 'start', max: 250, runs: [['WHITE', 'cream']], in: 'w3' }
+          ]
+        },
+        {
+          id: 'c12-p1',
+          label: 'Under the gate',
+          tone: 'paper',
+          layout: ['h', 0.62, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c12/p1-a', bleed: 'tlr', alt: 'A pilot\'s eye view diving steeply at the bottom of a gate that stands on the grass.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with two notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '28 November', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 560, t: 'A steep low dive through the bottom of a gate counts now. andAgainFPV dived under a gate standing on the grass, nose far down and just off the ground, and the game threw the gate away as a quad on its side in the dirt.', in: 'a' },
+            { k: 'note', x: 70, y: 980, w: 860, d: '28 November', t: 'A quad with its props up that has been off the ground for three quarters of a second flies through, and the gate counts.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1150, w: 860, d: '28 November', t: 'A quad lying on its back in the dirt still does not count.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c12-p2',
+          label: 'White gates',
+          tone: 'paper',
+          layout: ['h', 0.5, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c12/p2-a', bleed: 'tlr', alt: 'A white race gate from the side a pilot flies into, the course\'s mark printed on its header and legs.' },
+            { id: 'b', art: 'c12/p2-b', bleed: 'blr', alt: 'The same gate from behind: plain white with a chequered edge, and no mark.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '28 November', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 560, t: 'The gates are white vinyl again. The race orange stays on the flags.', in: 'a' },
+            { k: 'cap', x: 70, yb: 1360, w: 600, t: 'A gate\'s mark is printed on the face you fly into. Its back is plain white and chequer.', in: 'b' }
+          ]
+        },
+        {
+          id: 'c12-p3',
+          label: 'Host a room',
+          tone: 'paper',
+          layout: ['h', 0.34, 0.03, 'a', ['h', 0.5, 0.03, 'b', 'c']],
+          panels: [
+            { id: 'a', art: 'c12/p3-a', bleed: 'tlr', alt: 'The maps page while hosting a room, a band across it saying to pick the map for your room.' },
+            { id: 'b', art: 'c12/p3-b', alt: 'The first room\'s options, with a button that says Open room and fly.' },
+            { id: 'c', art: 'c12/p3-c', bleed: 'blr', alt: 'Flying in the town, a banner across the top with the room\'s code and a Copy link button.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '28 November', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 520, t: 'Hosting a room is four presses: Multiplayer, what to fly, Host a room, and a double click on the map.', in: 'a' },
+            { k: 'cap', x: 70, y: 540, w: 520, t: 'The first time, it asks the room\'s options and keeps them, but never a password.', in: 'b' },
+            { k: 'cap', x: 70, yb: 1360, w: 560, t: 'You take off at once, under a banner with the room\'s code and Copy link.', in: 'c' }
+          ]
+        },
+        {
+          id: 'c12-p4',
+          label: 'Back to your room',
+          tone: 'paper',
+          layout: ['h', 0.34, 0.03, 'a', ['h', 0.5, 0.03, 'b', 'c']],
+          panels: [
+            { id: 'a', art: 'c12/p4-a', bleed: 'tlr', alt: 'The front page with a room still open: Back to your room on the bar, and a panel for the room where Multiplayer was.' },
+            { id: 'b', art: 'c12/p4-b', alt: 'The results page of a run in a room, with Leave room and Quit to title.' },
+            { id: 'c', art: 'c12/p4-c', bleed: 'blr', alt: 'The Multiplayer page, where Leave room lands.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '28 November', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 560, t: 'While you are in a room, every menu has Back to your room, and the cover\'s Multiplayer panel is your room\'s.', in: 'a' },
+            { k: 'cap', x: 400, y: 540, w: 540, t: 'A run that ends in a room has Leave room and Quit to title.', in: 'b' },
+            { k: 'cap', x: 70, yb: 1360, w: 600, t: 'Leave room lands on the Multiplayer page. And Play with bots in Mini games no longer drops you back on the Mini games page.', in: 'c' }
+          ]
+        },
+        {
+          id: 'c12-p5',
+          label: 'Lesson 9-2',
+          tone: 'paper',
+          layout: ['h', 0.62, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c12/p5-a', bleed: 'tlr', alt: 'A footbridge over the lane in Hibari Yard, seen from low down, with air under its deck.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with two notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '27 November', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 560, t: 'Lesson 9-2, Powerloop, sends you under the footbridge or the billboard: under it first, then up and over.', in: 'a' },
+            { k: 'note', x: 70, y: 980, w: 860, d: '27 November', t: 'It said to loop over a container stack or the bando wall, and a loop over something standing on the ground never counted.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1150, w: 860, d: '27 November', t: 'Lessons 9-3 and 10-3 had the same fault, and are fixed too.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c12-p6',
+          label: 'Get it on Steam',
+          tone: 'paper',
+          layout: ['h', 0.37, 0.03, 'a', ['h', 0.6, 0.03, 'b', 'c']],
+          panels: [
+            { id: 'a', art: 'c12/p6-a', bleed: 'tlr', alt: 'The cover of Update 1.0.1 for the Steam announcement: WebFPV Update 1.0.1 over a quad and a white gate, with panels for Dive it low, Rooms, White gates and Fixed.' },
+            { id: 'b', art: 'c12/p6-b', alt: 'A magazine page titled Browser or Steam?, with what the Steam edition adds.' },
+            { id: 'c', fill: 'ink', bleed: 'blr', alt: 'A black panel with two notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 570, t: '28 November', in: 'b' },
+            { k: 'cap', x: 70, y: 620, w: 560, t: 'The Steam edition went on sale on 27 November. On the web the cover\'s sticker says Get it on Steam, and a press opens Browser or Steam?, a page of what it adds.', in: 'b' },
+            { k: 'note', x: 70, y: 1145, w: 860, d: 'Above', t: 'Update 1.0.1\'s own cover, made for its Steam announcement.', in: 'c', small: true },
+            { k: 'note', x: 70, y: 1245, w: 860, d: '28 November', t: 'The panel you meet on leaving a flight leads with Steam, and the run that earns a licence gets one panel with the Steam sticker.', in: 'c', small: true }
+          ]
+        },
+        {
+          id: 'c12-p7',
+          label: 'Next',
+          tone: 'paper',
+          layout: ['h', 0.56, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c12/p7-a', bleed: 'tlr', alt: 'White gates across a grass field, seen from over the racing line.' },
+            {
+              id: 'b',
+              fill: 'paper',
+              fx: [{ k: 'focus', at: [0.5, 0.56], r: [0.46, 0.3], n: 130, alpha: 0.7 }],
+              alt: 'A panel labelled Chapter 13, with one line lettered across it: the game will keep building.'
+            }
+          ],
+          words: [
+            { k: 'cap', x: 70, y: 70, w: 440, t: 'A gate to dive under and a room you can always get back to. Pick one and go for a fly.', in: 'a' },
+            { k: 'tag', x: 80, y: 860, t: 'Chapter 13', in: 'b' },
             { k: 'letter', x: 500, y: 1010, size: 84, rot: -3, max: 820, runs: [['THE GAME WILL ', 'cream']], in: 'b' },
             { k: 'letter', x: 500, y: 1110, size: 84, rot: -3, max: 820, runs: [['KEEP BUILDING.', 'sakura']], in: 'b' },
             { k: 'fly', x: 500, y: 1220, t: 'FLY NOW', name: 'Fly WebFPV', href: 'https://webfpv.org/sim/', in: 'b' }
