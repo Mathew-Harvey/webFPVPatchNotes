@@ -1,0 +1,20 @@
+{
+  "id": "p3-a",
+  "treatment": "colour",
+  "from": "p3-a",
+  "world": "shop",
+  "simulator": "/index.html?map=warehouse&craft=whoop65&fly=1",
+  "commit": "0bc49a39",
+  "frame": [
+    1872,
+    1846
+  ],
+  "crop": {
+    "left": 134,
+    "top": 0,
+    "width": 1605,
+    "height": 1846
+  },
+  "framing": null,
+  "clip": null
+}

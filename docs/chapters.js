@@ -88,7 +88,7 @@
             { k: 'letter', x: 84, y: 420, size: 96, anchor: 'start', max: 560, runs: [['FLY DECENT', 'mint']], in: 'hero' },
             { k: 'head', x: 76, y: 470, w: 520, t: 'How a browser sim got built, in the words of the pilot who built it.', in: 'hero' },
             { k: 'sub', x: 76, y: 600, w: 420, t: 'andAgainFPV', in: 'hero' },
-            { k: 'tag', x: 76, y: 680, t: 'New: Chapter 12, Update 1.0.1', in: 'hero' },
+            { k: 'tag', x: 76, y: 680, t: 'New: Chapter 13, Ten languages', in: 'hero' },
             { k: 'tag', x: 66, y: 1002, t: 'The gate', in: 'w1' },
             { k: 'letter', x: 60, y: 1342, size: 44, anchor: 'start', max: 246, runs: [['THE QUESTION', 'mint']], in: 'w1' },
             { k: 'tag', x: 372, y: 1024, t: 'The builder', in: 'w2' },
@@ -3327,12 +3327,154 @@
               id: 'b',
               fill: 'paper',
               fx: [{ k: 'focus', at: [0.5, 0.56], r: [0.46, 0.3], n: 130, alpha: 0.7 }],
-              alt: 'A panel labelled Chapter 13, with one line lettered across it: the game will keep building.'
+              alt: 'A paper panel, labelled Chapter 13, with its title lettered across it: Ten languages. The next page starts it.'
             }
           ],
           words: [
             { k: 'cap', x: 70, y: 70, w: 440, t: 'A gate to dive under and a room you can always get back to. Pick one and go for a fly.', in: 'a' },
             { k: 'tag', x: 80, y: 860, t: 'Chapter 13', in: 'b' },
+            { k: 'letter', x: 500, y: 1010, size: 104, rot: -3, max: 820, runs: [['TEN', 'mint']], in: 'b' },
+            { k: 'letter', x: 500, y: 1120, size: 104, rot: -3, max: 820, runs: [['LANGUAGES', 'mint']], in: 'b' },
+            { k: 'sub', x: 160, y: 1200, w: 680, t: 'Turn the page.', center: true, in: 'b' }
+          ]
+        }
+      ]
+    },
+
+    {
+      id: 'c13',
+      n: 13,
+      title: 'Ten languages',
+      date: '29 November 2026',
+      sources: [
+        'Commits merged to main in the simulator (Mathew-Harvey/WebFPVSimulator) from 17 to 29 November 2026 that Chapters 11 and 12 did not letter, listed in STORYBOARD.md',
+        'Frames drawn by the simulator at 0bc49a3 for this chapter, and frames the yard cat and languages threads drew in the simulator, listed in tools/shoot/c13.js'
+      ],
+      pages: [
+        {
+          id: 'c13-cover',
+          label: 'Cover',
+          tone: 'paper',
+          layout: ['h', 0.7, 0.022, 'hero', ['v', 1 / 3, 0.03, 'w1', ['v', 0.5, -0.03, 'w2', 'w3']]],
+          panels: [
+            { id: 'hero', art: 'c13/cover-hero', alt: 'The game\'s front page in Japanese: Fly solo, Multiplayer and Mini games, every word on it translated.' },
+            { id: 'w1', art: 'c13/cover-w1', alt: 'A black cat low on a lawn, stalking.', link: 'c13-p2' },
+            { id: 'w2', art: 'c13/cover-w2', alt: 'A bearded man in a red and black checked flannel shirt in a woodworking shop.', link: 'c13-p3' },
+            { id: 'w3', art: 'c13/cover-w3', alt: 'Small race gates on a lawn in front of a house, seen from over the start mat.', link: 'c13-p4' }
+          ],
+          words: [
+            { k: 'tag', x: 74, y: 80, t: 'Chapter 13', in: 'hero' },
+            { k: 'letter', x: 74, y: 290, size: 176, anchor: 'start', max: 680, runs: [['WEB', 'cream'], ['FPV', 'sakura']], in: 'hero' },
+            { k: 'letter', x: 84, y: 400, size: 72, anchor: 'start', max: 760, runs: [['TEN LANGUAGES', 'mint']], in: 'hero' },
+            { k: 'tag', x: 76, y: 470, t: '17 to 29 November 2026', in: 'hero' },
+            { k: 'tag', x: 66, y: 1002, t: 'The yards', in: 'w1' },
+            { k: 'letter', x: 60, y: 1342, size: 44, anchor: 'start', max: 270, runs: [['THE CAT', 'mint']], in: 'w1' },
+            { k: 'tag', x: 372, y: 1024, t: 'The shop', in: 'w2' },
+            { k: 'letter', x: 352, y: 1342, size: 44, anchor: 'start', max: 270, runs: [['RED FLANNO', 'sakura']], in: 'w2' },
+            { k: 'tag', x: 700, y: 1044, t: 'The track', in: 'w3' },
+            { k: 'letter', x: 690, y: 1342, size: 44, anchor: 'start', max: 250, runs: [['TRACK 5', 'cream']], in: 'w3' }
+          ]
+        },
+        {
+          id: 'c13-p1',
+          label: 'Ten languages',
+          tone: 'paper',
+          layout: ['h', 0.42, 0.03, 'a', ['h', 0.5, 0.03, 'b', 'c']],
+          panels: [
+            { id: 'a', art: 'c13/p1-a', bleed: 'tlr', alt: 'A career lesson\'s briefing in Japanese: the lesson\'s title, its steps, the coach\'s balloon and the Fly button, all in Japanese.' },
+            { id: 'b', art: 'c13/p1-b', alt: 'Settings in Japanese, the cursor on the Language row.' },
+            { id: 'c', art: 'c13/p1-c', bleed: 'blr', alt: 'A race in Russian: the lap timer, the coach\'s line and the readouts in Russian.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '28 and 29 November', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 560, t: 'The Steam edition speaks ten languages: English, Simplified Chinese, Japanese, Korean, Hindi, Spanish, Brazilian Portuguese, German, French and Russian.', in: 'a' },
+            { k: 'cap', x: 70, y: 660, w: 520, t: 'It starts in your Steam language, and Settings has a Language row.', in: 'b' },
+            { k: 'cap', x: 70, yb: 1360, w: 600, t: 'Every line is translated, the lessons and the flight\'s own words too. The browser game stays in English.', in: 'c' }
+          ]
+        },
+        {
+          id: 'c13-p2',
+          label: 'The yard cat',
+          tone: 'paper',
+          layout: ['h', 0.46, 0.03, 'a', ['v', 0.5, 0.03, 'b', 'c']],
+          panels: [
+            { id: 'a', art: 'c13/p2-a', bleed: 'tlr', alt: 'A black cat with big yellow eyes low on a lawn, stalking toward the camera, houses behind it.' },
+            { id: 'b', art: 'c13/p2-b', bleed: 'bl', alt: 'The black cat in mid pounce in front of a house\'s steps.' },
+            { id: 'c', art: 'c13/p2-c', bleed: 'br', alt: 'The black cat leaping straight up beside a gate post, its paws up, at a quad in the sky.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '21 November', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 560, t: 'A black cat lives in the three house yards now, and it hunts your quad wherever the track goes.', in: 'a' },
+            { k: 'cap', x: 60, yb: 1360, w: 400, t: 'It stalks, ducks under you, bats and pounces, and it never touches you.', in: 'b' },
+            { k: 'cap', x: 540, y: 740, w: 400, t: 'Hang over it and it leaps, paws up. Chase it three times and it bolts.', in: 'c' }
+          ]
+        },
+        {
+          id: 'c13-p3',
+          label: 'Thomas',
+          tone: 'paper',
+          layout: ['h', 0.8, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c13/p3-a', bleed: 'tlr', alt: 'Thomas in his shop in a red and black checked flannel shirt, open over a black tee.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with one note on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '17 November', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 520, t: 'Thomas wears a red flanno now.', in: 'a' },
+            { k: 'note', x: 70, y: 1230, w: 860, d: '18 November', t: 'And he is solid: fly into him and he says sorry, every time.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c13-p4',
+          label: 'Track 5 and the builder',
+          tone: 'paper',
+          layout: ['h', 0.6, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c13/p4-a', bleed: 'tlr', alt: 'Small race gates and a tall frame on a lawn in front of a house, seen from over the start mat, with the black cat lying in the grass.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with three notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '21 November', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 560, t: 'RaceGOW6 Track 5 is the track in the three house yards, in place of Track 4, with stacks of its own.', in: 'a' },
+            { k: 'note', x: 70, y: 950, w: 860, d: '22 November', t: 'In the track builder, two gates can be combined into one gate that scores both openings, once a lap. Split apart undoes it.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1110, w: 860, d: '21 November', t: 'The builder\'s GIF export has an Isometric view.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c13-p5',
+          label: 'Also',
+          tone: 'paper',
+          layout: ['h', 0.44, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c13/p5-a', bleed: 'tlr', alt: 'A question over Settings: Turn on 3D mode?, with Keep it off lit and Turn 3D on beside it.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with six notes on it.' }
+          ],
+          words: [
+            { k: 'note', x: 70, y: 690, w: 860, d: '25 November', t: '3D mode asks first now, with Keep it off lit, so a double press cannot turn it on.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 805, w: 860, d: '20 November', t: 'Three new songs in the music: Piano Hook, Piano Hook in the Rain and Shave and a Haircut Hoedown.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 920, w: 860, d: '20 November', t: 'A landing off the start block no longer draws the quad nose down on flat ground.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1035, w: 860, d: '23 November', t: 'The radio check says throttle and yaw are swapped only when both sticks show it.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1150, w: 860, d: '24 November', t: 'Pressed against a wall, the bounce count goes up by one, not a few every second.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1265, w: 860, d: '29 November', t: 'A Flight feel report from the bug form carries your tune with it.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c13-p6',
+          label: 'Next',
+          tone: 'paper',
+          layout: ['h', 0.56, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c13/p6-a', bleed: 'tlr', alt: 'The Fly solo page in Japanese: Career, the racing ways, Freestyle, the Builder and Mini games.' },
+            {
+              id: 'b',
+              fill: 'paper',
+              fx: [{ k: 'focus', at: [0.5, 0.56], r: [0.46, 0.3], n: 130, alpha: 0.7 }],
+              alt: 'A panel labelled Chapter 14, with one line lettered across it: the game will keep building.'
+            }
+          ],
+          words: [
+            { k: 'cap', x: 70, y: 70, w: 440, t: 'A cat in the yards and a game in ten languages. Pick one and go for a fly.', in: 'a' },
+            { k: 'tag', x: 80, y: 860, t: 'Chapter 14', in: 'b' },
             { k: 'letter', x: 500, y: 1010, size: 84, rot: -3, max: 820, runs: [['THE GAME WILL ', 'cream']], in: 'b' },
             { k: 'letter', x: 500, y: 1110, size: 84, rot: -3, max: 820, runs: [['KEEP BUILDING.', 'sakura']], in: 'b' },
             { k: 'fly', x: 500, y: 1220, t: 'FLY NOW', name: 'Fly WebFPV', href: 'https://webfpv.org/sim/', in: 'b' }

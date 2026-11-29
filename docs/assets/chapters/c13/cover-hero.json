@@ -1,0 +1,25 @@
+{
+  "id": "cover-hero",
+  "treatment": "colour",
+  "from": "cover-hero",
+  "world": "ja",
+  "simulator": "/index.html?edition=steam&lang=ja",
+  "commit": "0bc49a39",
+  "frame": [
+    1100,
+    1200
+  ],
+  "crop": {
+    "left": 63,
+    "top": 0,
+    "width": 975,
+    "height": 1010
+  },
+  "framing": null,
+  "clip": [
+    0,
+    190,
+    1100,
+    1010
+  ]
+}

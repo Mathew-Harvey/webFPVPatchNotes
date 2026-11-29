@@ -1,0 +1,20 @@
+{
+  "id": "cover-w2",
+  "treatment": "colour",
+  "from": "cover-w2",
+  "world": "shop",
+  "simulator": "/index.html?map=warehouse&craft=whoop65&fly=1",
+  "commit": "0bc49a39",
+  "frame": [
+    613,
+    740
+  ],
+  "crop": {
+    "left": 0,
+    "top": 0,
+    "width": 613,
+    "height": 740
+  },
+  "framing": null,
+  "clip": null
+}

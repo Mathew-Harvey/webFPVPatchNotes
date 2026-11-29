@@ -1,0 +1,20 @@
+{
+  "id": "p6-a",
+  "treatment": "colour",
+  "from": "p6-a",
+  "world": "ja",
+  "simulator": "/index.html?edition=steam&lang=ja",
+  "commit": "0bc49a39",
+  "frame": [
+    1280,
+    720
+  ],
+  "crop": {
+    "left": 202,
+    "top": 0,
+    "width": 876,
+    "height": 720
+  },
+  "framing": null,
+  "clip": null
+}

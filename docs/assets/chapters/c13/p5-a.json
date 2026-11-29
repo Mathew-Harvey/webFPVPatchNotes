@@ -1,0 +1,25 @@
+{
+  "id": "p5-a",
+  "treatment": "colour",
+  "from": "p5-a",
+  "world": "en",
+  "simulator": "/index.html",
+  "commit": "0bc49a39",
+  "frame": [
+    900,
+    640
+  ],
+  "crop": {
+    "left": 0,
+    "top": 0,
+    "width": 438,
+    "height": 288
+  },
+  "framing": null,
+  "clip": [
+    180,
+    175.8125,
+    540,
+    288.375
+  ]
+}

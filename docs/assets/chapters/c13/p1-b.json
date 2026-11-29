@@ -1,0 +1,20 @@
+{
+  "id": "p1-b",
+  "treatment": "colour",
+  "from": "p1-b",
+  "world": "ja",
+  "simulator": "/index.html?edition=steam&lang=ja",
+  "commit": "0bc49a39",
+  "frame": [
+    1280,
+    720
+  ],
+  "crop": {
+    "left": 0,
+    "top": 46,
+    "width": 1280,
+    "height": 628
+  },
+  "framing": null,
+  "clip": null
+}
