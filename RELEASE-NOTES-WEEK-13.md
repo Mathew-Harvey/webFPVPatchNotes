@@ -6,7 +6,7 @@ The book's version of these notes is chapter 13, Ten languages, in `docs/chapter
 
 ## Languages
 
-- **Ten languages in the Steam edition (28 and 29 November).** English, Simplified Chinese, Japanese, Korean, Hindi, Spanish, Brazilian Portuguese, German, French and Russian. Every line is translated, the lessons and the flight's own words too. It starts in your Steam language, and Settings has a Language row. The browser game stays in English. Simulator commits 124d8358, a56b3001, 3532495d, 8ac8df1a and ec1717b3.
+- **Ten languages in the Steam edition (28 and 29 November).** English, Simplified Chinese, Japanese, Korean, Hindi, Spanish, Brazilian Portuguese, German, French and Russian. Every line is translated, the lessons and the flight's own words too. It starts in your Steam language, and Settings has a Language row. Simulator commits 124d8358, a56b3001, 3532495d, 8ac8df1a and ec1717b3.
 
 ## The yards and the shop
 

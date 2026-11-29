@@ -3389,7 +3389,7 @@
             { k: 'tag', x: 70, y: 70, t: '28 and 29 November', in: 'a' },
             { k: 'cap', x: 70, y: 120, w: 560, t: 'The Steam edition speaks ten languages: English, Simplified Chinese, Japanese, Korean, Hindi, Spanish, Brazilian Portuguese, German, French and Russian.', in: 'a' },
             { k: 'cap', x: 70, y: 660, w: 520, t: 'It starts in your Steam language, and Settings has a Language row.', in: 'b' },
-            { k: 'cap', x: 70, yb: 1360, w: 600, t: 'Every line is translated, the lessons and the flight\'s own words too. The browser game stays in English.', in: 'c' }
+            { k: 'cap', x: 70, yb: 1360, w: 600, t: 'Every line is translated, the lessons and the flight\'s own words too.', in: 'c' }
           ]
         },
         {
