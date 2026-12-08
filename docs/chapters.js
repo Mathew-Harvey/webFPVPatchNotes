@@ -88,7 +88,7 @@
             { k: 'letter', x: 84, y: 420, size: 96, anchor: 'start', max: 560, runs: [['FLY DECENT', 'mint']], in: 'hero' },
             { k: 'head', x: 76, y: 470, w: 520, t: 'How a browser sim got built, in the words of the pilot who built it.', in: 'hero' },
             { k: 'sub', x: 76, y: 600, w: 420, t: 'andAgainFPV', in: 'hero' },
-            { k: 'tag', x: 76, y: 680, t: 'New: Chapter 13, Ten languages', in: 'hero' },
+            { k: 'tag', x: 76, y: 680, t: 'New: Chapter 16, Race your own map', in: 'hero' },
             { k: 'tag', x: 66, y: 1002, t: 'The gate', in: 'w1' },
             { k: 'letter', x: 60, y: 1342, size: 44, anchor: 'start', max: 246, runs: [['THE QUESTION', 'mint']], in: 'w1' },
             { k: 'tag', x: 372, y: 1024, t: 'The builder', in: 'w2' },
@@ -3469,12 +3469,376 @@
               id: 'b',
               fill: 'paper',
               fx: [{ k: 'focus', at: [0.5, 0.56], r: [0.46, 0.3], n: 130, alpha: 0.7 }],
-              alt: 'A panel labelled Chapter 14, with one line lettered across it: the game will keep building.'
+              alt: 'A paper panel, labelled Chapter 14, with its title lettered across it: Build it, fly theirs. The next page starts it.'
             }
           ],
           words: [
             { k: 'cap', x: 70, y: 70, w: 440, t: 'A cat in the yards and a game in ten languages. Pick one and go for a fly.', in: 'a' },
             { k: 'tag', x: 80, y: 860, t: 'Chapter 14', in: 'b' },
+            { k: 'letter', x: 500, y: 1010, size: 104, rot: -3, max: 820, runs: [['BUILD IT,', 'mint']], in: 'b' },
+            { k: 'letter', x: 500, y: 1120, size: 104, rot: -3, max: 820, runs: [['FLY THEIRS', 'mint']], in: 'b' },
+            { k: 'sub', x: 160, y: 1200, w: 680, t: 'Turn the page.', center: true, in: 'b' }
+          ]
+        }
+      ]
+    },
+
+    {
+      id: 'c14',
+      n: 14,
+      title: 'Build it, fly theirs',
+      date: '5 December 2026',
+      sources: [
+        'Commits merged to main in the simulator (Mathew-Harvey/WebFPVSimulator) from 29 November to 5 December 2026 that Chapter 13 did not letter, listed in STORYBOARD.md',
+        'Frames drawn by the simulator for this chapter, listed in tools/shoot/c14.js'
+      ],
+      pages: [
+        {
+          id: 'c14-cover',
+          label: 'Cover',
+          tone: 'paper',
+          layout: ['h', 0.7, 0.022, 'hero', ['v', 1 / 3, 0.03, 'w1', ['v', 0.5, -0.03, 'w2', 'w3']]],
+          panels: [
+            { id: 'hero', art: 'c14/cover-hero', alt: "The game's front page with four panels: Fly solo, Multiplayer, Mini games and the new Builder." },
+            { id: 'w1', art: 'c14/cover-w1', alt: 'A race track from above in the track builder, its gates numbered and a dashed line through them.', link: 'c14-p1' },
+            { id: 'w2', art: 'c14/cover-w2', alt: "The builder's first page, What are you building?, with five inch racing, whoop racing and freestyle to pick from.", link: 'c14-p2' },
+            { id: 'w3', art: 'c14/cover-w3', alt: 'The Fly solo page with a Maps and Tracks panel, made by pilots.', link: 'c14-p3' }
+          ],
+          words: [
+            { k: 'tag', x: 74, y: 80, t: 'Chapter 14', in: 'hero' },
+            { k: 'letter', x: 74, y: 290, size: 176, anchor: 'start', max: 680, runs: [['WEB', 'cream'], ['FPV', 'sakura']], in: 'hero' },
+            { k: 'letter', x: 84, y: 400, size: 72, anchor: 'start', max: 760, runs: [['BUILD IT, FLY THEIRS', 'mint']], in: 'hero' },
+            { k: 'tag', x: 76, y: 470, t: '1 to 5 December 2026', in: 'hero' },
+            { k: 'tag', x: 66, y: 1002, t: 'The Builder', in: 'w1' },
+            { k: 'letter', x: 60, y: 1342, size: 44, anchor: 'start', max: 270, runs: [['BUILD IT', 'mint']], in: 'w1' },
+            { k: 'tag', x: 372, y: 1024, t: 'The picker', in: 'w2' },
+            { k: 'letter', x: 352, y: 1342, size: 44, anchor: 'start', max: 270, runs: [['PICK ONE', 'sakura']], in: 'w2' },
+            { k: 'tag', x: 700, y: 1044, t: 'Made by pilots', in: 'w3' },
+            { k: 'letter', x: 690, y: 1342, size: 44, anchor: 'start', max: 250, runs: [['FLY THEIRS', 'cream']], in: 'w3' }
+          ]
+        },
+        {
+          id: 'c14-p1',
+          label: 'The builder',
+          tone: 'paper',
+          layout: ['h', 0.42, 0.03, 'a', ['h', 0.5, 0.03, 'b', 'c']],
+          panels: [
+            { id: 'a', art: 'c14/p1-a', bleed: 'tlr', alt: 'The front page: Mini games and the Builder, a fourth panel with a pencil and the words Make your own.' },
+            { id: 'b', art: 'c14/p1-b', alt: 'What are you building?: five inch racing, whoop racing and freestyle, each on a card with a picture.' },
+            { id: 'c', art: 'c14/p1-c', bleed: 'blr', alt: 'A pilot\'s map from above in the builder, a town of buildings inside a ring of pines.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '5 December', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 520, t: 'The Builder is on the front page now, a fourth panel beside Fly solo, Multiplayer and Mini games. One press and you are building.', in: 'a' },
+            { k: 'cap', x: 70, y: 660, w: 520, t: 'Pick a five inch race track, a whoop room or a whole freestyle map to start.', in: 'b' },
+            { k: 'cap', x: 70, yb: 1360, w: 640, t: 'Press Fly this map to try it straight away, and publish it when it is ready.', in: 'c' }
+          ]
+        },
+        {
+          id: 'c14-p2',
+          label: 'Maps and Tracks',
+          tone: 'paper',
+          layout: ['h', 0.52, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c14/p2-a', bleed: 'tlr', alt: 'Fly solo\'s three panels: Freestyle, Maps and Tracks with the words I built this, and Builder.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with three notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '5 December', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 560, t: 'Fly solo and Multiplayer have a Maps and Tracks panel, made by pilots: every track and map other pilots have built and shared.', in: 'a' },
+            { k: 'note', x: 70, y: 860, w: 860, d: '5 December', t: 'Fly one on your own from Fly solo.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 980, w: 860, d: '5 December', t: 'Or host a room on it from Multiplayer and bring your friends.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1100, w: 860, d: '5 December', t: 'Fly solo opens the Builder too, so a track you build is one press from a flight.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c14-p3',
+          label: 'Rooms and lessons',
+          tone: 'paper',
+          layout: ['h', 0.34, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c14/p3-a', bleed: 'tlr', alt: 'A race track in the builder in 3D, its gates numbered and a dashed line through them.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with five notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '1 to 5 December', in: 'a' },
+            { k: 'note', x: 70, y: 560, w: 860, d: '30 November', t: 'In a free room everyone flies their own quad, and the black cat prowls every RaceGOW room.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 685, w: 860, d: '3 December', t: 'Career lesson goals say plainly what to do, and a Show me button pictures each move first.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 810, w: 860, d: '3 December', t: 'A short intro explains Angle and Acro before you pick one.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 935, w: 860, d: '1 December', t: 'On Linux, a radio that Steam turns into a gamepad flies its throttle again.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1060, w: 860, d: '5 December', t: 'RaceGOW6 Track 6 is the track in the three house yards in place of Track 5, and the cat stays.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c14-p4',
+          label: 'Fixes',
+          tone: 'paper',
+          layout: ['h', 0.6, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c14/p4-a', bleed: 'tlr', alt: 'A pilot\'s map from above, a town with roads and a water tower inside a ring of pines.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with three notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '2 and 3 December', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 520, t: 'And the small things pilots wrote in about.', in: 'a' },
+            { k: 'note', x: 70, y: 950, w: 860, d: '3 December', t: 'The off screen arrow is a dart now, so it points one way only.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1075, w: 860, d: '2 December', t: 'At a five inch track\'s start, the pilots\' corner keeps out of the racing line.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1200, w: 860, d: '1 December', t: 'In a house with a dining table, you can fly under it, as it looks like you should.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c14-p5',
+          label: 'Next',
+          tone: 'paper',
+          layout: ['h', 0.56, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c14/p5-a', bleed: 'tlr', alt: 'The front page again, with Fly solo, Multiplayer, Mini games and the Builder.' },
+            {
+              id: 'b',
+              fill: 'paper',
+              fx: [{ k: 'focus', at: [0.5, 0.56], r: [0.46, 0.3], n: 130, alpha: 0.7 }],
+              alt: 'A paper panel, labelled Chapter 15, with its title lettered across it: The North Pole. The next page starts it.'
+            }
+          ],
+          words: [
+            { k: 'cap', x: 70, y: 70, w: 440, t: 'A builder on the front page and every pilot\'s map one press away. Pick one and go for a fly.', in: 'a' },
+            { k: 'tag', x: 80, y: 860, t: 'Chapter 15', in: 'b' },
+            { k: 'letter', x: 500, y: 1010, size: 104, rot: -3, max: 820, runs: [['THE NORTH', 'mint']], in: 'b' },
+            { k: 'letter', x: 500, y: 1120, size: 104, rot: -3, max: 820, runs: [['POLE', 'mint']], in: 'b' },
+            { k: 'sub', x: 160, y: 1200, w: 680, t: 'Turn the page.', center: true, in: 'b' }
+          ]
+        }
+      ]
+    },
+
+    {
+      id: 'c15',
+      n: 15,
+      title: 'The North Pole',
+      date: '6 December 2026',
+      sources: [
+        'Commits merged to main in the simulator (Mathew-Harvey/WebFPVSimulator) on 5 and 6 December 2026, listed in STORYBOARD.md',
+        'Frames drawn by the simulator for this chapter, listed in tools/shoot/c15.js'
+      ],
+      pages: [
+        {
+          id: 'c15-cover',
+          label: 'Cover',
+          tone: 'paper',
+          layout: ['h', 0.7, 0.022, 'hero', ['v', 1 / 3, 0.03, 'w1', ['v', 0.5, -0.03, 'w2', 'w3']]],
+          panels: [
+            { id: 'hero', art: 'c15/cover-hero', alt: 'A snowy village square with a big Christmas tree, a barn and strings of coloured flags, under a late sun.' },
+            { id: 'w1', art: 'c15/cover-w1', alt: "The toy hall's open bay door with a Christmas tree inside it.", link: 'c15-p1' },
+            { id: 'w2', art: 'c15/cover-w2', alt: 'A ribbon on the grass leading through a race gate toward the next one, with an arrow on it.', link: 'c15-p2' },
+            { id: 'w3', art: 'c15/cover-w3', alt: 'A quad in the snow with a small red Santa hat on it.', link: 'c15-p3' }
+          ],
+          words: [
+            { k: 'tag', x: 74, y: 80, t: 'Chapter 15', in: 'hero' },
+            { k: 'letter', x: 74, y: 290, size: 176, anchor: 'start', max: 680, runs: [['WEB', 'cream'], ['FPV', 'sakura']], in: 'hero' },
+            { k: 'letter', x: 84, y: 400, size: 72, anchor: 'start', max: 760, runs: [['THE NORTH POLE', 'mint']], in: 'hero' },
+            { k: 'tag', x: 76, y: 470, t: '6 December 2026', in: 'hero' },
+            { k: 'tag', x: 66, y: 1002, t: 'The map', in: 'w1' },
+            { k: 'letter', x: 60, y: 1342, size: 44, anchor: 'start', max: 270, runs: [['NORTH POLE', 'mint']], in: 'w1' },
+            { k: 'tag', x: 372, y: 1024, t: 'The ribbon', in: 'w2' },
+            { k: 'letter', x: 352, y: 1342, size: 44, anchor: 'start', max: 270, runs: [['FLIGHT LINE', 'sakura']], in: 'w2' },
+            { k: 'tag', x: 700, y: 1044, t: 'Every quad', in: 'w3' },
+            { k: 'letter', x: 690, y: 1342, size: 44, anchor: 'start', max: 250, runs: [['SANTA HATS', 'cream']], in: 'w3' }
+          ]
+        },
+        {
+          id: 'c15-p1',
+          label: 'The North Pole Workshop',
+          tone: 'paper',
+          layout: ['h', 0.46, 0.03, 'a', ['v', 0.5, 0.03, 'b', 'c']],
+          panels: [
+            { id: 'a', art: 'c15/p1-a', bleed: 'tlr', alt: 'The North Pole Workshop from above: a village of small snow roofed houses round a lit tree, an ice rink and a frozen lake.' },
+            { id: 'b', art: 'c15/p1-b', bleed: 'bl', alt: 'A whoop on its start inside the toy hall, a wooden floor and gift boxes round it.' },
+            { id: 'c', art: 'c15/p1-c', bleed: 'br', alt: 'Presents hanging under red and orange parachutes over the snow, a candy cane arch beside them.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '6 December', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 560, t: 'A new Freestyle map: Santa\'s village in the late sun, with a toy hall, a village square and its tree, a reindeer stable, candy cane arches, an ice rink and a frozen lake.', in: 'a' },
+            { k: 'cap', x: 60, yb: 1360, w: 400, t: 'On a whoop, you start inside the toy hall, and everything in it is built to its size.', in: 'b' },
+            { k: 'cap', x: 540, y: 740, w: 400, t: 'Chase the sleigh over the village while presents fall under parachutes.', in: 'c' }
+          ]
+        },
+        {
+          id: 'c15-p2',
+          label: 'Whoop or five inch',
+          tone: 'paper',
+          layout: ['h', 0.6, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c15/p2-a', bleed: 'tlr', alt: 'The toy hall\'s big bay door, open, with a Christmas tree and presents inside.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with three notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '6 December', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 560, t: 'On a five inch there is room to open up over the snow and dive through the bay doors.', in: 'a' },
+            { k: 'note', x: 70, y: 950, w: 860, d: '6 December', t: 'On a whoop, drop down the chimney into the toy hall and thread the belts, the train tunnel and the mail tube.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1075, w: 860, d: '6 December', t: 'It leads the Freestyle list from 1 December to 6 January, and stays in the list after that.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c15-p3',
+          label: 'Flight line',
+          tone: 'paper',
+          layout: ['h', 0.5, 0.03, 'a', ['v', 0.5, 0.03, 'b', 'c']],
+          panels: [
+            { id: 'a', art: 'c15/p3-a', bleed: 'tlr', alt: 'A ribbon on the grass runs from a race gate to the next one, with a yellow arrow on it pointing the way.' },
+            { id: 'b', art: 'c15/p3-b', bleed: 'bl', alt: 'A small card in the corner of a race, headed New: Flight line, with a Got it button and a Turn it off button.' },
+            { id: 'c', fill: 'ink', bleed: 'br', alt: 'A black panel with two notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '6 December', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 560, t: 'A ribbon on the track shows which way to go: from the gate you have just flown, through the next one, to the one after it. The arrows point the way.', in: 'a' },
+            { k: 'note', x: 540, y: 790, w: 400, d: '6 December', t: 'It is on by default, and a short card tells you so the first time you fly.', in: 'b', small: true },
+            { k: 'note', x: 540, y: 960, w: 400, d: '6 December', t: 'Turn it off any time in Settings, Screen, Flight line.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c15-p4',
+          label: 'Hats and flags',
+          tone: 'paper',
+          layout: ['h', 0.58, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c15/p4-a', bleed: 'tlr', alt: 'A quad wearing a small red Santa hat, in front of the toy hall\'s open door.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with three notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '6 December', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 560, t: 'Every quad wears a Santa hat from 1 December to 6 January.', in: 'a' },
+            { k: 'note', x: 70, y: 900, w: 860, d: '5 December', t: 'Flags now count when you round them wide: a clean wide turn around the pole never counted before.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1025, w: 860, d: '4 December', t: 'In 3D mode the Keyboard throttle row no longer promises a spring back.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c15-p5',
+          label: 'Next',
+          tone: 'paper',
+          layout: ['h', 0.56, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c15/p5-a', bleed: 'tlr', alt: 'The village from low over the snow, boards and lanterns lit.' },
+            {
+              id: 'b',
+              fill: 'paper',
+              fx: [{ k: 'focus', at: [0.5, 0.56], r: [0.46, 0.3], n: 130, alpha: 0.7 }],
+              alt: 'A paper panel, labelled Chapter 16, with its title lettered across it: Race your own map. The next page starts it.'
+            }
+          ],
+          words: [
+            { k: 'cap', x: 70, y: 70, w: 440, t: 'A village and a ribbon. Pick one and go for a fly.', in: 'a' },
+            { k: 'tag', x: 80, y: 860, t: 'Chapter 16', in: 'b' },
+            { k: 'letter', x: 500, y: 1010, size: 104, rot: -3, max: 820, runs: [['RACE YOUR', 'mint']], in: 'b' },
+            { k: 'letter', x: 500, y: 1120, size: 104, rot: -3, max: 820, runs: [['OWN MAP', 'mint']], in: 'b' },
+            { k: 'sub', x: 160, y: 1200, w: 680, t: 'Turn the page.', center: true, in: 'b' }
+          ]
+        }
+      ]
+    },
+
+    {
+      id: 'c16',
+      n: 16,
+      title: 'Race your own map',
+      date: '8 December 2026',
+      sources: [
+        'Commits merged to main in the simulator (Mathew-Harvey/WebFPVSimulator) from 6 to 8 December 2026, listed in STORYBOARD.md',
+        'Frames drawn by the simulator for this chapter, listed in tools/shoot/c16.js'
+      ],
+      pages: [
+        {
+          id: 'c16-cover',
+          label: 'Cover',
+          tone: 'paper',
+          layout: ['h', 0.7, 0.022, 'hero', ['v', 1 / 3, 0.03, 'w1', ['v', 0.5, -0.03, 'w2', 'w3']]],
+          panels: [
+            { id: 'hero', art: 'c16/cover-hero', alt: 'A race through a ruined town: a glowing green gate, a pale line on the ground leading to it, and a black cat sitting on the apron.' },
+            { id: 'w1', art: 'c16/cover-w1', alt: 'The gates of a map numbered in order on its plan, a yellow line joining them.', link: 'c16-p1' },
+            { id: 'w2', art: 'c16/cover-w2', alt: 'A magazine page headed Race your map, with a picture and three steps.', link: 'c16-p2' },
+            { id: 'w3', art: 'c16/cover-w3', alt: 'A magazine page headed The black cat, with a picture of a black cat and three steps.', link: 'c16-p3' }
+          ],
+          words: [
+            { k: 'tag', x: 74, y: 80, t: 'Chapter 16', in: 'hero' },
+            { k: 'letter', x: 74, y: 290, size: 176, anchor: 'start', max: 680, runs: [['WEB', 'cream'], ['FPV', 'sakura']], in: 'hero' },
+            { k: 'letter', x: 84, y: 400, size: 72, anchor: 'start', max: 760, runs: [['RACE YOUR OWN MAP', 'mint']], in: 'hero' },
+            { k: 'tag', x: 76, y: 470, t: '6 to 8 December 2026', in: 'hero' },
+            { k: 'tag', x: 66, y: 1002, t: 'In order', in: 'w1' },
+            { k: 'letter', x: 60, y: 1342, size: 44, anchor: 'start', max: 270, runs: [['THE ORDER', 'mint']], in: 'w1' },
+            { k: 'tag', x: 372, y: 1024, t: 'The builder', in: 'w2' },
+            { k: 'letter', x: 352, y: 1342, size: 44, anchor: 'start', max: 270, runs: [['RACE IT', 'sakura']], in: 'w2' },
+            { k: 'tag', x: 700, y: 1044, t: 'The map cat', in: 'w3' },
+            { k: 'letter', x: 690, y: 1342, size: 44, anchor: 'start', max: 250, runs: [['THE CAT', 'cream']], in: 'w3' }
+          ]
+        },
+        {
+          id: 'c16-p1',
+          label: 'Race your map',
+          tone: 'paper',
+          layout: ['h', 0.5, 0.03, 'a', ['h', 0.5, 0.03, 'b', 'c']],
+          panels: [
+            { id: 'a', art: 'c16/p1-a', bleed: 'tlr', alt: 'The gates of a map put in order on its plan in the builder, a yellow line joining them.' },
+            { id: 'b', art: 'c16/p1-b', alt: 'A magazine page headed Race your map, with a picture and three steps.' },
+            { id: 'c', art: 'c16/p1-c', bleed: 'blr', alt: 'A race through a map: a glowing green gate and a pale line on the ground leading to it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '8 December', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 620, t: 'Put the gates of a freestyle map in order in the map builder and the map becomes a race. Press Race, click the gates in the order you fly them, and turn it round if it goes the wrong way.', in: 'a' },
+            { k: 'cap', x: 540, yb: 1360, w: 400, t: 'The next gate glows and the flight line follows the race, timed like a yard track.', in: 'c' }
+          ]
+        },
+        {
+          id: 'c16-p2',
+          label: 'The black cat',
+          tone: 'paper',
+          layout: ['h', 0.55, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c16/p2-a', bleed: 'tlr', alt: 'A magazine page headed The black cat, with a picture of a black cat and three steps.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with three notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '8 December', in: 'a' },
+            { k: 'note', x: 70, y: 830, w: 860, d: '8 December', t: 'The black cat is a piece for maps now. Put it where it should live, and it hunts your quad.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 955, w: 860, d: '8 December', t: 'A map can hold up to three cats.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1080, w: 860, d: '8 December', t: 'It never touches you: it is something to play with, never something to crash into.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1205, w: 860, d: '8 December', t: 'Race and the cat each get a short magazine page the first time you use them.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c16-p3',
+          label: 'Tricks by name',
+          tone: 'paper',
+          layout: ['h', 0.2, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', fill: 'paper', bleed: 'tlr', fx: [{ k: 'focus', at: [0.5, 0.5], r: [0.5, 0.4], n: 90, alpha: 0.6 }], alt: 'A paper panel with TRICKS BY NAME lettered across it.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with five notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 60, t: '6 December', in: 'a' },
+            { k: 'letter', x: 70, y: 200, size: 96, anchor: 'start', max: 860, runs: [['TRICKS ', 'mint'], ['BY NAME', 'sakura']], in: 'a' },
+            { k: 'note', x: 70, y: 380, w: 860, d: '6 December', t: 'Trick names are on for everyone now, once, and the Scoring row in Settings changes it.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 505, w: 860, d: '6 December', t: 'A big or slow Powerloop is called a Powerloop, and a slow Split-S a Split-S.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 630, w: 860, d: '6 December', t: 'Lesson 10-3 takes its Powerloop and Split-S in either order.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 755, w: 860, d: '6 December', t: 'A trick that needs a lap, like Matty Twister or Blindflip, waits for its lap and is called whole.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 880, w: 860, d: '8 December', t: 'On a radio whose menu button keeps changing, the pause menu no longer resumes itself.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c16-p4',
+          label: 'Next',
+          tone: 'paper',
+          layout: ['h', 0.56, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c16/p4-a', bleed: 'tlr', alt: 'A ribbon on the grass leading through race gates across a field.' },
+            {
+              id: 'b',
+              fill: 'paper',
+              fx: [{ k: 'focus', at: [0.5, 0.56], r: [0.46, 0.3], n: 130, alpha: 0.7 }],
+              alt: 'A panel labelled Chapter 17, with one line lettered across it: the game will keep building.'
+            }
+          ],
+          words: [
+            { k: 'cap', x: 70, y: 70, w: 440, t: 'Your own gates in order, a cat to chase you round them, and tricks called by name. Pick one and go for a fly.', in: 'a' },
+            { k: 'tag', x: 80, y: 860, t: 'Chapter 17', in: 'b' },
             { k: 'letter', x: 500, y: 1010, size: 84, rot: -3, max: 820, runs: [['THE GAME WILL ', 'cream']], in: 'b' },
             { k: 'letter', x: 500, y: 1110, size: 84, rot: -3, max: 820, runs: [['KEEP BUILDING.', 'sakura']], in: 'b' },
             { k: 'fly', x: 500, y: 1220, t: 'FLY NOW', name: 'Fly WebFPV', href: 'https://webfpv.org/sim/', in: 'b' }

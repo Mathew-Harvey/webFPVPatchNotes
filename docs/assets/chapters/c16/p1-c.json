@@ -1,0 +1,22 @@
+{
+  "id": "p1-c",
+  "treatment": "colour",
+  "from": "p1-c",
+  "world": null,
+  "simulator": null,
+  "commit": null,
+  "frame": null,
+  "crop": {
+    "left": 0,
+    "top": 162,
+    "width": 1440,
+    "height": 576
+  },
+  "framing": null,
+  "clip": [
+    0,
+    0,
+    1440,
+    900
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "cover-w2",
+  "treatment": "colour",
+  "from": "cover-w2",
+  "world": null,
+  "simulator": null,
+  "commit": null,
+  "frame": null,
+  "crop": {
+    "left": 0,
+    "top": 72,
+    "width": 560,
+    "height": 676
+  },
+  "framing": null,
+  "clip": [
+    440,
+    40,
+    560,
+    820
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "p3-a",
+  "treatment": "colour",
+  "from": "p3-a",
+  "world": null,
+  "simulator": null,
+  "commit": null,
+  "frame": null,
+  "crop": {
+    "left": 2,
+    "top": 0,
+    "width": 1917,
+    "height": 1000
+  },
+  "framing": null,
+  "clip": [
+    830,
+    540,
+    1920,
+    1000
+  ]
+}

@@ -929,6 +929,28 @@ Seven pages: the cover and six, 17 to 29 November 2026. The owner's ask of 29 No
 
 Rig frames from the simulator at 0bc49a3, served from a checkout and run through `tools/shoot/c13.js` on the Low preset, the yard on Medium. The Japanese frames are this checkout's own Steam preview (`?edition=steam&lang=ja`), the browser game with the Steam edition's languages on, which is how the simulator's own language checks see them. Thomas is held at a moment of his own clock as in Chapter 11. The yard frame is Track 5 from behind the whoop on its start, with any word on screen that names an FPV VIP hidden. The 3D mode frame is the real question over Settings. Five frames were drawn in the simulator by the threads that built the features and are copied in as they are: the cat stalking, pouncing and leaping (`/mnt/project-files/black-cat/heads-high/`, 21 November 2026, High preset) and a lesson in Japanese and a race in Russian (`/mnt/project-files/i18n-work/shots/`, 28 November 2026). Nothing is painted, and no frame is given a heavier ink treatment than Chapters 9 to 12.
 
+## Chapters 14, 15 and 16. Build it, fly theirs; The North Pole; Race your own map
+
+The owner's ask of 8 December: "Update the manga release notes comic to bring it up to speed with all the patches". Chapter 14 is update 1.0.3 (1 to 5 December), Chapter 15 is update 1.0.4 (6 December), Chapter 16 is what reached the simulator's `main` after that, up to e9e1e50 (6 to 8 December). Chapter 13's last page is now the lead in, and the one link out moved to Chapter 16's last page. Dates are Perth time (AWST), from each commit's time. FACTS letters T, U and V follow Chapter 13's S. Pictures are frames the project's threads drew in the simulator, copied in and cut to their panels, listed in `tools/shoot/c14.js`, `c15.js` and `c16.js`. No FPV VIP is named: a lesson's "Heads' Yard" and a house's table are said without the name. No price, no latency, speed or smoothness claim, no code signing and no Steam only track is lettered, and no other sim is named.
+
+| ID | Lettered | Source |
+| --- | --- | --- |
+| T-01 | Builder as the front page's fourth panel, Maps and Tracks made by pilots, fly one or host a room | 84cf8de, 88163ec, 5 December |
+| T-02 | Lesson goals, Show me, Angle or Acro intro | ff2243f, 3 December |
+| T-03 | Own quad in a free room, the cat in RaceGOW rooms, the Linux radio | the 1.0.3 Steam notes |
+| T-04 | RaceGOW6 Track 6 in place of Track 5 | 4735e5d, 5 December |
+| T-05 | Dart arrows, pilots' corner, dining table | 82abe3c, 437d20e, 404f7fb |
+| U-01 | North Pole Workshop, whoop and five inch, the sleigh chase, the season window | a8f50e1 and the 1.0.4 Steam notes |
+| U-02 | Flight line | 5eefe7d |
+| U-03 | Santa hats | 0968ab7 to ba033e9 |
+| U-04 | Flags rounded wide, Keyboard throttle row in 3D | d3bc2a5, 041c610, c5a8c5b |
+| V-01 | Map races, the glowing gate and the flight line | c56f533 |
+| V-02 | The black cat on a map, three at most, two intro pages | c56f533 |
+| V-03 | Trick names on for everyone, Powerloop and Split-S, 10-3, lap tricks | d4bac6e, bbd6107 |
+| V-04 | Pause menu on a radio whose menu button keeps changing | 1582b66 |
+
+Chapters 14 to 16 leave out: every latency, speed, delay, smoothness or frame rate claim, which keeps out the long session slowdown fix (656d6a2); code signing; the check scripts and PROGRESS only notes; the bug board's other fixes with no player word; the SteamOS fonts and radio work (a draft pull request at the time of writing); the Steam hangar's hats; and the held pull requests 297 and 298.
+
 ## What is not lettered
 
 - A whoop mass, in grams or any other unit. Not 16 g, not 23.4 g, not 710 g on a whoop panel. Chapter 2 keeps to it: its whoop page letters the gravity and the motors, not the mass.
