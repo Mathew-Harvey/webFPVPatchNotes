@@ -3819,7 +3819,9 @@
             { k: 'note', x: 70, y: 505, w: 860, d: '6 December', t: 'A big or slow Powerloop is called a Powerloop, and a slow Split-S a Split-S.', in: 'b', small: true },
             { k: 'note', x: 70, y: 630, w: 860, d: '6 December', t: 'Lesson 10-3 takes its Powerloop and Split-S in either order.', in: 'b', small: true },
             { k: 'note', x: 70, y: 755, w: 860, d: '6 December', t: 'A trick that needs a lap, like Matty Twister or Blindflip, waits for its lap and is called whole.', in: 'b', small: true },
-            { k: 'note', x: 70, y: 880, w: 860, d: '8 December', t: 'On a radio whose menu button keeps changing, the pause menu no longer resumes itself.', in: 'b', small: true }
+            { k: 'note', x: 70, y: 880, w: 860, d: '8 December', t: 'On a radio whose menu button keeps changing, the pause menu no longer resumes itself.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1005, w: 860, d: '8 December', t: 'On Steam Deck and SteamOS, text now fits on screen, and the game sees the radio Steam Input hands it under Proton.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1130, w: 860, d: '7 December', t: 'Conifer trees, the cedars of Kodama Onsen most of all, no longer stop you with branches you could not see.', in: 'b', small: true }
           ]
         },
         {

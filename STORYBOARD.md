@@ -947,9 +947,10 @@ The owner's ask of 8 December: "Update the manga release notes comic to bring it
 | V-01 | Map races, the glowing gate and the flight line | c56f533 |
 | V-02 | The black cat on a map, three at most, two intro pages | c56f533 |
 | V-03 | Trick names on for everyone, Powerloop and Split-S, 10-3, lap tricks | d4bac6e, bbd6107 |
+| V-05 | Steam Deck and SteamOS text, the radio under Proton, conifer needles | Steam update 1.0.5 notes, repack PR 32, 6844b8c |
 | V-04 | Pause menu on a radio whose menu button keeps changing | 1582b66 |
 
-Chapters 14 to 16 leave out: every latency, speed, delay, smoothness or frame rate claim, which keeps out the long session slowdown fix (656d6a2); code signing; the check scripts and PROGRESS only notes; the bug board's other fixes with no player word; the SteamOS fonts and radio work (a draft pull request at the time of writing); the Steam hangar's hats; and the held pull requests 297 and 298.
+Chapters 14 to 16 leave out: every latency, speed, delay, smoothness or frame rate claim, which keeps out the long session slowdown fix (656d6a2); code signing; the check scripts and PROGRESS only notes; the bug board's other fixes with no player word; the Steam hangar's hats; and the held pull requests 297 and 298.
 
 ## What is not lettered
 

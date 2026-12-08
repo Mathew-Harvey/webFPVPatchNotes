@@ -27,3 +27,5 @@ The book's version of these notes is chapters 14, 15 and 16 in `docs/chapters.js
 - **The black cat on a map (8 December).** Up to three, loaded only by a map that has one, with two magazine intro pages in the builder. Simulator commit c56f533.
 - **Trick names (6 December).** On for everyone once, Powerloop and Split-S read when big or slow, 10-3 in either order, lap tricks held for their lap. Simulator commits d4bac6e and bbd6107.
 - **Pause menu (8 December).** A radio whose menu button keeps changing no longer resumes the pause menu. Simulator commit 1582b66.
+- **Steam Deck and SteamOS (8 December).** Text fits on screen and the Proton radio is seen, from the 1.0.5 notes.
+- **Conifers (7 December).** Needles drawn down to where the tree is solid. Simulator commit 6844b8c.
