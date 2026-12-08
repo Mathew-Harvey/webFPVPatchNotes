@@ -977,3 +977,7 @@ Chapters 14 to 16 leave out: every latency, speed, delay, smoothness or frame ra
 ## Self review
 
 Motive comes before product: the question and the yes, then him, then anyone who cannot install or buy a sim. The builder is shown, then flown. The feel is asked, not answered: no mass, no formula. The testers are named as the credits name them. The line about a real quad comes after the work, not on the cover. The last page is a comic page with one link out and a blank panel, which is the reason to want the next chapter.
+
+## Owner's word, chapters 14 to 16
+
+2026-12-08 08:03Z, Mat: "Push to main". Covers chapters 14, 15 and 16 as in PR 25, pushed as a fast forward.
