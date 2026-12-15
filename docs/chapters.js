@@ -88,7 +88,7 @@
             { k: 'letter', x: 84, y: 420, size: 96, anchor: 'start', max: 560, runs: [['FLY DECENT', 'mint']], in: 'hero' },
             { k: 'head', x: 76, y: 470, w: 520, t: 'How a browser sim got built, in the words of the pilot who built it.', in: 'hero' },
             { k: 'sub', x: 76, y: 600, w: 420, t: 'andAgainFPV', in: 'hero' },
-            { k: 'tag', x: 76, y: 680, t: 'New: Chapter 16, Race your own map', in: 'hero' },
+            { k: 'tag', x: 76, y: 680, t: 'New: Chapter 17, Race your club', in: 'hero' },
             { k: 'tag', x: 66, y: 1002, t: 'The gate', in: 'w1' },
             { k: 'letter', x: 60, y: 1342, size: 44, anchor: 'start', max: 246, runs: [['THE QUESTION', 'mint']], in: 'w1' },
             { k: 'tag', x: 372, y: 1024, t: 'The builder', in: 'w2' },
@@ -3835,12 +3835,145 @@
               id: 'b',
               fill: 'paper',
               fx: [{ k: 'focus', at: [0.5, 0.56], r: [0.46, 0.3], n: 130, alpha: 0.7 }],
-              alt: 'A panel labelled Chapter 17, with one line lettered across it: the game will keep building.'
+              alt: 'A paper panel, labelled Chapter 17, with its title lettered across it: Race your club. The next page starts it.'
             }
           ],
           words: [
             { k: 'cap', x: 70, y: 70, w: 440, t: 'Your own gates in order, a cat to chase you round them, and tricks called by name. Pick one and go for a fly.', in: 'a' },
             { k: 'tag', x: 80, y: 860, t: 'Chapter 17', in: 'b' },
+            { k: 'letter', x: 500, y: 1010, size: 104, rot: -3, max: 820, runs: [['RACE YOUR', 'mint']], in: 'b' },
+            { k: 'letter', x: 500, y: 1120, size: 104, rot: -3, max: 820, runs: [['CLUB', 'mint']], in: 'b' },
+            { k: 'sub', x: 160, y: 1200, w: 680, t: 'Turn the page.', center: true, in: 'b' }
+          ]
+        }
+      ]
+    },
+
+    {
+      id: 'c17',
+      n: 17,
+      title: 'Race your club',
+      date: '15 December 2026',
+      sources: [
+        'Commits merged to main in the simulator (Mathew-Harvey/WebFPVSimulator) and the board (Mathew-Harvey/webfpvsimulator-leaderboard) from 9 to 15 December 2026, and the Steam update 1.0.6 notes, listed in STORYBOARD.md',
+        'Frames drawn by the simulator for this chapter, listed in tools/shoot/c17.js'
+      ],
+      pages: [
+        {
+          id: 'c17-cover',
+          label: 'Cover',
+          tone: 'paper',
+          layout: ['h', 0.52, 0.022, 'hero', ['h', 0.4, 0.03, 'w1', ['v', 0.5, -0.03, 'w2', 'w3']]],
+          panels: [
+            { id: 'hero', art: 'c17/cover-hero', alt: 'Track cards with the pilot\'s own best lap printed in green on each: You 10.07, You 13.25, You 14.31, You 16.43 and You 20.14.' },
+            { id: 'w1', art: 'c17/cover-w1', alt: 'The Clubs page: Join a club, Start a club, Names in a new club, Back.', link: 'c17-p2' },
+            { id: 'w2', art: 'c17/cover-w2', alt: 'One track card, Switchback, with the best lap You 16.43 on it.', link: 'c17-p1' },
+            { id: 'w3', art: 'c17/cover-w3', alt: 'One track card, Grand Prix, with the best lap You 20.14 on it.', link: 'c17-p4' }
+          ],
+          words: [
+            { k: 'tag', x: 74, y: 80, t: 'Chapter 17', in: 'hero' },
+            { k: 'letter', x: 74, y: 290, size: 176, anchor: 'start', max: 680, runs: [['WEB', 'cream'], ['FPV', 'sakura']], in: 'hero' },
+            { k: 'letter', x: 84, y: 400, size: 72, anchor: 'start', max: 760, runs: [['RACE YOUR CLUB', 'mint']], in: 'hero' },
+            { k: 'tag', x: 76, y: 470, t: '9 to 15 December 2026', in: 'hero' },
+            { k: 'tag', x: 66, y: 760, t: 'Start one', in: 'w1' },
+            { k: 'tag', x: 66, y: 1040, t: 'Your laps', in: 'w2' },
+            { k: 'tag', x: 530, y: 1060, t: 'And the rest', in: 'w3' }
+          ]
+        },
+        {
+          id: 'c17-p1',
+          label: 'Your best on every card',
+          tone: 'paper',
+          layout: ['h', 0.55, 0.03, 'a', ['h', 0.4, 0.03, 'b', 'c']],
+          panels: [
+            { id: 'a', art: 'c17/p1-a', bleed: 'tlr', alt: 'Track cards, each with the pilot\'s own best lap in green on it.' },
+            { id: 'b', art: 'c17/p1-b', alt: 'The My times page: every track flown, with the best lap on each.' },
+            { id: 'c', fill: 'ink', bleed: 'blr', alt: 'A black panel with two notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '9 December', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 520, t: 'Every track card shows your own best lap on it.', in: 'a' },
+            { k: 'note', x: 70, y: 1085, w: 860, d: '9 December', t: 'Your best on one track no longer counts as your best on all of them: each track keeps its own.', in: 'c', small: true },
+            { k: 'note', x: 70, y: 1215, w: 860, d: '9 December', t: 'My times, under Fly solo, lists every track you have flown, your best, how many laps and your best of each day.', in: 'c', small: true }
+          ]
+        },
+        {
+          id: 'c17-p2',
+          label: 'Clubs',
+          tone: 'paper',
+          layout: ['h', 0.22, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c17/p2-a', bleed: 'tlr', alt: 'The Clubs page: Join a club, Start a club, Names in a new club, Back.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with six notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 760, y: 60, t: '9 December', in: 'a' },
+            { k: 'note', x: 70, y: 385, w: 860, d: '9 December', t: "Start a Club on a pilots' track, share its code, and your club or Discord mates race it on one board, in the browser or on Steam.", in: 'b', small: true },
+            { k: 'note', x: 70, y: 510, w: 860, d: '9 December', t: 'Join with the code or a link. A Club holds up to three tracks, and the organiser can start a new night.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 635, w: 860, d: '9 December', t: "Every member's best lap on each track goes on the Club's board, with your place.", in: 'b', small: true },
+            { k: 'note', x: 70, y: 760, w: 860, d: '9 December', t: 'The Club has a page of its own, made for a screen at the field.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 885, w: 860, d: '9 December', t: "Laps flown with Arcade, a tune, a changed weight or 3D on stay off a Club's board.", in: 'b', small: true },
+            { k: 'note', x: 70, y: 1010, w: 860, d: '9 December', t: 'A Club is never listed. Nobody finds it without its code.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c17-p3',
+          label: 'On Steam',
+          tone: 'paper',
+          layout: ['h', 0.2, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', fill: 'paper', bleed: 'tlr', fx: [{ k: 'focus', at: [0.5, 0.5], r: [0.5, 0.4], n: 90, alpha: 0.6 }], alt: 'A paper panel with ON STEAM lettered across it.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with six notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 60, t: '10 December, update 1.0.6', in: 'a' },
+            { k: 'letter', x: 70, y: 200, size: 96, anchor: 'start', max: 860, runs: [['ON ', 'mint'], ['STEAM', 'sakura']], in: 'a' },
+            { k: 'note', x: 70, y: 380, w: 860, d: '10 December', t: 'Steam now has a native Linux build. Proton is still the default, and the update notes say how to try the native one.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 505, w: 860, d: '10 December', t: 'On Steam Deck and any game pad, the D-pad moves through the menus like the arrow keys. A chooses and B goes back.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 630, w: 860, d: '10 December', t: 'Quitting no longer hangs while your progress saves, and Steam Cloud can no longer bring back an older save over a newer one.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 755, w: 860, d: '10 December', t: 'Achievements that count things pick up from your Steam totals, so a new PC or a reinstall does not start them from zero.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 880, w: 860, d: '10 December', t: 'Pressing Host twice for a LAN room no longer starts two rooms, and bug reports no longer carry your Steam name or home folder.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1005, w: 860, d: '10 December', t: 'Clubs ask you before the game goes online.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c17-p4',
+          label: 'Fixes',
+          tone: 'paper',
+          layout: ['h', 0.2, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', fill: 'paper', bleed: 'tlr', fx: [{ k: 'focus', at: [0.5, 0.5], r: [0.5, 0.4], n: 90, alpha: 0.6 }], alt: 'A paper panel with THE FIXES lettered across it.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with eight notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 60, t: '9 to 15 December', in: 'a' },
+            { k: 'letter', x: 70, y: 200, size: 96, anchor: 'start', max: 860, runs: [['THE ', 'mint'], ['FIXES', 'sakura']], in: 'a' },
+            { k: 'note', x: 70, y: 380, w: 860, d: '9 December', t: 'Pushing the stick up now moves a menu cursor up, on every radio and pad.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 505, w: 860, d: '9 December', t: 'Pressing reset with a missile on you now counts as a hit, not a dodge.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 630, w: 860, d: '9 December', t: 'In Quad Ball, set down works over the pitch again.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 755, w: 860, d: '10 December', t: 'Fir trees, on the North Pole Workshop and Hyoura Island, stop you at their branches and not in the snow under them.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 880, w: 860, d: '11 December', t: 'A tune sent from a touch screen now says it was flown on touch.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1005, w: 860, d: '12 December', t: 'Pressing Overview when you are alone in a room no longer shows an error.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1130, w: 860, d: '14 December', t: 'In a room, the host who starts a round from the pause menu is in it.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1255, w: 860, d: '15 December', t: 'A Powerloop flown big now ends as a Powerloop, not a Flip.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c17-p5',
+          label: 'Next',
+          tone: 'paper',
+          layout: ['h', 0.56, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c17/p5-a', bleed: 'tlr', alt: 'Two more track cards, each with a best lap printed on it.' },
+            {
+              id: 'b',
+              fill: 'paper',
+              fx: [{ k: 'focus', at: [0.5, 0.56], r: [0.46, 0.3], n: 130, alpha: 0.7 }],
+              alt: 'A panel with one line lettered across it: the game will keep building.'
+            }
+          ],
+          words: [
+            { k: 'cap', x: 70, y: 70, w: 440, t: 'Your best on every card, and a Club to race it in. Pick one and go for a fly.', in: 'a' },
             { k: 'letter', x: 500, y: 1010, size: 84, rot: -3, max: 820, runs: [['THE GAME WILL ', 'cream']], in: 'b' },
             { k: 'letter', x: 500, y: 1110, size: 84, rot: -3, max: 820, runs: [['KEEP BUILDING.', 'sakura']], in: 'b' },
             { k: 'fly', x: 500, y: 1220, t: 'FLY NOW', name: 'Fly WebFPV', href: 'https://webfpv.org/sim/', in: 'b' }

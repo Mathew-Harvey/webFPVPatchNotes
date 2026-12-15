@@ -952,6 +952,37 @@ The owner's ask of 8 December: "Update the manga release notes comic to bring it
 
 Chapters 14 to 16 leave out: every latency, speed, delay, smoothness or frame rate claim, which keeps out the long session slowdown fix (656d6a2); code signing; the check scripts and PROGRESS only notes; the bug board's other fixes with no player word; the Steam hangar's hats; and the held pull requests 297 and 298.
 
+## Chapter 17. Race your club
+
+The owner's ask of 15 December: add Chapter 17 for everything player facing on the simulator's `main` after e9e1e50 (8 December), the board in the same window and any Steam notes after 1.0.5. Dates are Perth time (AWST), from each commit's time. FACTS letters W follow V. Chapter 16's last page is now the lead in (it names Chapter 17 and Race your club), and the one link out moved to Chapter 17's last page. Pictures are frames the update 1.0.6 pack drew in the simulator (`/mnt/project-files/steam-update-1.0.6/source/`, example laps on a fresh profile), cut to their panels, listed in `tools/shoot/c17.js`. The cards frame is cut above its dock and above the pilots' cards so no button and no pilot's name shows. The board repository was read for commits; the landing page repository was not attached to this session, so nothing from it is lettered.
+
+| ID | Lettered | Source |
+| --- | --- | --- |
+| W-01 | Your own best lap on every track card; each track keeps its own best, not one shared by all | 3fc8c43, 4d94bb7, 9 December |
+| W-02 | My times under Fly solo: every track flown, best, laps, best of each day | 3fc8c43, 0b10378, 9 December |
+| W-03 | Start a Club on a pilots' track, eight letter code, browser and Steam, organiser can start a new night | a1b31fb, board 6c3087e, 9 December |
+| W-04 | Join by code or link; one to three tracks | a1b31fb, board 6c3087e, 9 December |
+| W-05 | Each member's best lap per track on the Club's board, with your place | a1b31fb, 9 December |
+| W-06 | The Club's page for a screen at the field | board 6c3087e, 9 December |
+| W-07 | Arcade, a tune, a changed weight or 3D keep a lap off a Club's board | a1b31fb, 9 December |
+| W-08 | A Club is never listed, found only by its code | board 6c3087e, 9 December |
+| W-09 | Native Linux on Steam, Proton still the default, how to try it is in the update notes | Steam update 1.0.6 notes, 10 December |
+| W-10 | D-pad moves through menus, A chooses, B goes back | Steam update 1.0.6 notes, 10 December |
+| W-11 | Quit save hang, Cloud older save, achievements from Steam totals, LAN Host twice, bug report privacy | Steam update 1.0.6 notes (repack PR 35), 10 December |
+| W-12 | Clubs ask before the Steam game goes online | 165cc97, 9 December; 1.0.6 notes |
+| W-13 | Stick up moves a menu cursor up | ca16119, 9 December |
+| W-14 | Reset with a missile on you is a hit | f6eaba7, 9 December |
+| W-15 | Quad Ball set down over the pitch | a9c1d0f, 9 December |
+| W-16 | Fir trees stop you at their branches (North Pole Workshop, Hyoura Island) | 6312b48, 10 December |
+| W-17 | Tune from a touch screen says touch | fc0c5d4, 11 December |
+| W-18 | Overview when alone in a room shows no error | e97d7ab, 12 December |
+| W-19 | Host who starts a round from the pause is in it | 921949a, 14 December |
+| W-20 | A big Powerloop ends as a Powerloop | 34a9792, 15 December |
+
+Dates on W-09 to W-11 are the pack's date (10 December, 19:09 Perth); the Steam repository is not in this repository.
+
+Chapter 17 leaves out: every latency, speed, delay, smoothness or frame rate claim, which keeps out "an impossible speed" in the rooms overview fix (3809afa) and the commits' own Latency lines; the web only map race boards (fb4623f, board 464cf6c), because no published map has a race on the board yet; results auto post; an admin taking one time off a track (board d5574d9); the Kayoumini and its parts viewer and pull requests 297 and 298, which are held; Steam hats and the 1.0.6 pack's events art; the sweep's check scripts, coverage and PROGRESS only notes; the Steam standings showing only the pilot's own times; the Linux depot and Vulkan, which are how, not what. No price, no code signing, no other sim and no FPV VIP is named, and nothing is said to have been flown or proven by pilots.
+
 ## What is not lettered
 
 - A whoop mass, in grams or any other unit. Not 16 g, not 23.4 g, not 710 g on a whoop panel. Chapter 2 keeps to it: its whoop page letters the gravity and the motors, not the mass.
@@ -981,3 +1012,7 @@ Motive comes before product: the question and the yes, then him, then anyone who
 ## Owner's word, chapters 14 to 16
 
 2026-12-08 08:03Z, Mat: "Push to main". Covers chapters 14, 15 and 16 as in PR 25, pushed as a fast forward.
+
+## Owner's word, chapter 17
+
+2026-12-15 01:24Z, Mat: brief to add Chapter 17 and to commit and push straight to main.

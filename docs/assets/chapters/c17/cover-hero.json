@@ -1,0 +1,22 @@
+{
+  "id": "cover-hero",
+  "treatment": "colour",
+  "from": "cover-hero",
+  "world": null,
+  "simulator": null,
+  "commit": null,
+  "frame": null,
+  "crop": {
+    "left": 0,
+    "top": 0,
+    "width": 700,
+    "height": 540
+  },
+  "framing": null,
+  "clip": [
+    30,
+    225,
+    700,
+    540
+  ]
+}
