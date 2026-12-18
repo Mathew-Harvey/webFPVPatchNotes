@@ -1,0 +1,22 @@
+{
+  "id": "p2-a",
+  "treatment": "colour",
+  "from": "p2-a",
+  "world": null,
+  "simulator": null,
+  "commit": null,
+  "frame": null,
+  "crop": {
+    "left": 107,
+    "top": 0,
+    "width": 1046,
+    "height": 660
+  },
+  "framing": null,
+  "clip": [
+    90,
+    0,
+    1260,
+    660
+  ]
+}

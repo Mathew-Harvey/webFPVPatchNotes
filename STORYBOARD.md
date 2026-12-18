@@ -983,6 +983,37 @@ Dates on W-09 to W-11 are the pack's date (10 December, 19:09 Perth); the Steam 
 
 Chapter 17 leaves out: every latency, speed, delay, smoothness or frame rate claim, which keeps out "an impossible speed" in the rooms overview fix (3809afa) and the commits' own Latency lines; the web only map race boards (fb4623f, board 464cf6c), because no published map has a race on the board yet; results auto post; an admin taking one time off a track (board d5574d9); the Kayoumini and its parts viewer and pull requests 297 and 298, which are held; Steam hats and the 1.0.6 pack's events art; the sweep's check scripts, coverage and PROGRESS only notes; the Steam standings showing only the pilot's own times; the Linux depot and Vulkan, which are how, not what. No price, no code signing, no other sim and no FPV VIP is named, and nothing is said to have been flown or proven by pilots.
 
+## Chapter 18. Squadding Quads
+
+The owner's ask of 18 December: "lets update the patch notes manga comic". Everything player facing on the simulator's `main` and the board after Chapter 17's window, 15 to 18 December, and the Steam update 1.1.0 notes. Dates are UTC from each commit (the pack's own date for Steam). FACTS letters X follow W. Chapter 17's last page is now the lead in and the one link out moved to Chapter 18's last page. Pictures are frames made by the threads that built the maps (`/mnt/project-files/steam-update-1.0.7/source/`) and checked the ratings (`/mnt/project-files/map-ratings-check/`), cut to their panels, listed in `tools/shoot/c18.js`.
+
+| ID | Lettered | Source |
+| --- | --- | --- |
+| X-01 | Squadding Quads Bando: roofless brick halls, upper floors, two chimneys, winding towers, gantry, overgrown, every gap flyable | sim 5b500f3 to 23fdf71, 15 December; 1.1.0 notes |
+| X-02 | Squadding Quads Field: open oaks to fly through, rope swing, goal, hedge gate, dead oak | sim 5b500f3 to 23fdf71, 15 December; 1.1.0 notes |
+| X-03 | Stars on every map, built in worlds too, shown on its card | sim 8fd868f, board b55cb75, 16 December |
+| X-04 | Most flown puts the most hours first | board b55cb75, sim 8fd868f, 16 December |
+| X-05 | Newest puts the newest first, built in included | sim 8fd868f, 16 December; 1.1.0 notes |
+| X-06 | The rate ask on leaving a map, never for a builder's own | sim 8fd868f, 96c8c62, 16 December |
+| X-07 | Copy link on every map and track picker, shared link shows the map picture | sim 97da857, 16 December |
+| X-08 | Film any time on a filming map: Start the take, F, 3 2 1 | Steam 1.1.0 notes, 16 December |
+| X-09 | Save video, Download, Another take | Steam 1.1.0 notes |
+| X-10 | Filming switch in the map builder's settings | Steam 1.1.0 notes |
+| X-11 | Stock tunes from pilots' rated tunes; own tune stays | Steam 1.1.0 notes |
+| X-12 | Both maps named in all ten languages | Steam 1.1.0 notes |
+| X-13 | Wizard asks the four moves again, Save waits, Start again | sim 2e48058, 16 December |
+| X-14 | Wrong way round channel turned, stick taken is named | sim 2e48058, 16 December |
+| X-15 | Tree Line counts any two trees side by side | sim 2e48058, 16 December |
+| X-16 | Tree Line no longer freezes at the start | sim c86fb0c, 17 December |
+| X-17 | Throttle mid stops at 0.99 | sim c86fb0c, 17 December |
+| X-18 | Desktop site phone radio read on Android's layout | sim d08b3f4, 18 December |
+
+Chapter 18 leaves out: every latency, speed, delay, smoothness or frame rate claim; the Dogfight and rooms overview fixes in the 1.1.0 notes; the Standings row (97da857, no description); Steam star ratings (ratings are web only, and the notes claim Newest only on Steam); the Kayoumini and pull requests 297 and 298, which are held; counts of any kind; the PROGRESS only commits. The pictures show no pilot's name. No price, no other sim and no FPV VIP is named, and no comparison of Steam with the web is made.
+
+## Owner's word, chapter 18
+
+2026-12-18 02:29Z, Mat: "lets update the patch notes manga comic".
+
 ## What is not lettered
 
 - A whoop mass, in grams or any other unit. Not 16 g, not 23.4 g, not 710 g on a whoop panel. Chapter 2 keeps to it: its whoop page letters the gravity and the motors, not the mass.

@@ -88,7 +88,7 @@
             { k: 'letter', x: 84, y: 420, size: 96, anchor: 'start', max: 560, runs: [['FLY DECENT', 'mint']], in: 'hero' },
             { k: 'head', x: 76, y: 470, w: 520, t: 'How a browser sim got built, in the words of the pilot who built it.', in: 'hero' },
             { k: 'sub', x: 76, y: 600, w: 420, t: 'andAgainFPV', in: 'hero' },
-            { k: 'tag', x: 76, y: 680, t: 'New: Chapter 17, Race your club', in: 'hero' },
+            { k: 'tag', x: 76, y: 680, t: 'New: Chapter 18, Squadding Quads', in: 'hero' },
             { k: 'tag', x: 66, y: 1002, t: 'The gate', in: 'w1' },
             { k: 'letter', x: 60, y: 1342, size: 44, anchor: 'start', max: 246, runs: [['THE QUESTION', 'mint']], in: 'w1' },
             { k: 'tag', x: 372, y: 1024, t: 'The builder', in: 'w2' },
@@ -3969,11 +3969,142 @@
               id: 'b',
               fill: 'paper',
               fx: [{ k: 'focus', at: [0.5, 0.56], r: [0.46, 0.3], n: 130, alpha: 0.7 }],
-              alt: 'A panel with one line lettered across it: the game will keep building.'
+              alt: 'A paper panel, labelled Chapter 18, with its title lettered across it: Squadding Quads. The next page starts it.'
             }
           ],
           words: [
             { k: 'cap', x: 70, y: 70, w: 440, t: 'Your best on every card, and a Club to race it in. Pick one and go for a fly.', in: 'a' },
+            { k: 'tag', x: 80, y: 860, t: 'Chapter 18', in: 'b' },
+            { k: 'letter', x: 500, y: 1010, size: 104, rot: -3, max: 820, runs: [['SQUADDING', 'mint']], in: 'b' },
+            { k: 'letter', x: 500, y: 1120, size: 104, rot: -3, max: 820, runs: [['QUADS', 'mint']], in: 'b' },
+            { k: 'sub', x: 160, y: 1200, w: 680, t: 'Turn the page.', center: true, in: 'b' }
+          ]
+        }
+      ]
+    },
+
+    {
+      id: 'c18',
+      n: 18,
+      title: 'Squadding Quads',
+      date: '18 December 2026',
+      sources: [
+        'Commits merged to main in the simulator (Mathew-Harvey/WebFPVSimulator) and the board (Mathew-Harvey/webfpvsimulator-leaderboard) from 15 to 18 December 2026, and the Steam update 1.1.0 notes, listed in STORYBOARD.md',
+        'Frames drawn by the simulator for this chapter, listed in tools/shoot/c18.js'
+      ],
+      pages: [
+        {
+          id: 'c18-cover',
+          label: 'Cover',
+          tone: 'paper',
+          layout: ['h', 0.52, 0.022, 'hero', ['h', 0.4, 0.03, 'w1', ['v', 0.5, -0.03, 'w2', 'w3']]],
+          panels: [
+            { id: 'hero', art: 'c18/cover-hero', alt: 'An old colliery from the air at dusk: a roofless brick hall with its beams showing, two chimneys, winding towers and a gantry, trees all round.' },
+            { id: 'w1', art: 'c18/cover-w1', alt: 'A wide field with one big old oak, a goal in the distance and paths across the ground.', link: 'c18-p1' },
+            { id: 'w2', art: 'c18/cover-w2', alt: 'The map picker: cards for Yumeboshi Land, Hanabi Sound, Hinode Park, Kumoi Towers, Hoshino Shoji and Tanada RX, each with five stars under its name.', link: 'c18-p2' },
+            { id: 'w3', art: 'c18/cover-w3', alt: 'The colliery from above: brick halls, a gantry, a chimney and a forest beyond.', link: 'c18-p3' }
+          ],
+          words: [
+            { k: 'tag', x: 74, y: 80, t: 'Chapter 18', in: 'hero' },
+            { k: 'letter', x: 74, y: 290, size: 176, anchor: 'start', max: 680, runs: [['WEB', 'cream'], ['FPV', 'sakura']], in: 'hero' },
+            { k: 'letter', x: 84, y: 400, size: 72, anchor: 'start', max: 760, runs: [['SQUADDING QUADS', 'mint']], in: 'hero' },
+            { k: 'tag', x: 76, y: 470, t: '15 to 18 December 2026', in: 'hero' },
+            { k: 'tag', x: 66, y: 760, t: 'The Field', in: 'w1' },
+            { k: 'tag', x: 66, y: 1040, t: 'Stars', in: 'w2' },
+            { k: 'tag', x: 530, y: 1060, t: 'Update 1.1.0', in: 'w3' }
+          ]
+        },
+        {
+          id: 'c18-p1',
+          label: 'Two new maps',
+          tone: 'paper',
+          layout: ['h', 0.55, 0.03, 'a', ['h', 0.4, 0.03, 'b', 'c']],
+          panels: [
+            { id: 'a', art: 'c18/p1-a', bleed: 'tlr', alt: 'The colliery from above: a roofless brick hall, a tall chimney, a gantry and winding towers over a forest.' },
+            { id: 'b', art: 'c18/p1-b', alt: 'Farmland with a big old oak, a goal and a rope swing across the ground.' },
+            { id: 'c', fill: 'ink', bleed: 'blr', alt: 'A black panel with two notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 70, t: '15 December', in: 'a' },
+            { k: 'cap', x: 70, y: 120, w: 520, t: 'Squadding Quads Bando, an old colliery left to the trees.', in: 'a' },
+            { k: 'note', x: 70, y: 1060, w: 860, d: '15 December', t: 'Squadding Quads Bando: brick halls with no roofs, upper floors to climb through, two tall chimneys, winding towers and a gantry, all overgrown. Every gap you can see is a line you can fly.', in: 'c', small: true },
+            { k: 'note', x: 70, y: 1230, w: 860, d: '15 December', t: 'Squadding Quads Field: open farmland with big old oaks you can fly through the middle of, a rope swing, a goal, a hedge gate and a dead oak to thread.', in: 'c', small: true }
+          ]
+        },
+        {
+          id: 'c18-p2',
+          label: 'Stars',
+          tone: 'paper',
+          layout: ['h', 0.42, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c18/p2-a', bleed: 'tlr', alt: 'The map picker: cards with five stars under each name.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with five notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 760, y: 60, t: '16 December', in: 'a' },
+            { k: 'note', x: 70, y: 650, w: 860, d: '16 December', t: 'Every map can be given one to five stars, the built in worlds too, and the stars show on its card.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 775, w: 860, d: '16 December', t: 'Most flown puts the maps pilots have spent the most hours in first.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 900, w: 860, d: '16 December', t: 'Newest puts the newest maps first, the built in ones included.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1025, w: 860, d: '16 December', t: 'Leave a map and it asks how it was. It never asks a builder to rate their own.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1150, w: 860, d: '16 December', t: 'Copy link is on every map and track picker, and a shared link shows the map\'s picture.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c18-p3',
+          label: 'Update 1.1.0',
+          tone: 'paper',
+          layout: ['h', 0.2, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', fill: 'paper', bleed: 'tlr', fx: [{ k: 'focus', at: [0.5, 0.5], r: [0.5, 0.4], n: 90, alpha: 0.6 }], alt: 'A paper panel with ON STEAM lettered across it.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with six notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 60, t: '16 December, update 1.1.0', in: 'a' },
+            { k: 'letter', x: 70, y: 200, size: 96, anchor: 'start', max: 860, runs: [['ON ', 'mint'], ['STEAM', 'sakura']], in: 'a' },
+            { k: 'note', x: 70, y: 380, w: 860, d: '16 December', t: 'On a filming map, like Drift Matsuri, you can film any time. The viewfinder waits for you: press Start the take or F, then a 3, 2, 1 and you are rolling.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 505, w: 860, d: '16 December', t: 'When the take ends, Save video puts it in your Videos folder, in a WebFPV folder and never over an older file. Or Download it, or go again with Another take.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 630, w: 860, d: '16 December', t: 'Building a freestyle map? Turn on Filming in its settings and the cars on it are judged as a filming map when it is flown.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 755, w: 860, d: '16 December', t: 'The five inch and the whoop start on a stock tune worked out from the tunes pilots sent in and rated better.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 880, w: 860, d: '16 December', t: 'A tune you set yourself stays exactly as you left it. Only a quad still on the old stock moves over.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1005, w: 860, d: '16 December', t: 'Two Squadding Quads maps are in the picker, named in all ten languages.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c18-p4',
+          label: 'Fixes',
+          tone: 'paper',
+          layout: ['h', 0.2, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', fill: 'paper', bleed: 'tlr', fx: [{ k: 'focus', at: [0.5, 0.5], r: [0.5, 0.4], n: 90, alpha: 0.6 }], alt: 'A paper panel with THE FIXES lettered across it.' },
+            { id: 'b', fill: 'ink', bleed: 'blr', alt: 'A black panel with six notes on it.' }
+          ],
+          words: [
+            { k: 'tag', x: 70, y: 60, t: '15 to 18 December', in: 'a' },
+            { k: 'letter', x: 70, y: 200, size: 96, anchor: 'start', max: 860, runs: [['THE ', 'mint'], ['FIXES', 'sakura']], in: 'a' },
+            { k: 'note', x: 70, y: 380, w: 860, d: '16 December', t: 'The stick calibration wizard asks you to make the four moves again at the end, and Save waits until all four are right. There is a Start again button.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 505, w: 860, d: '16 December', t: 'A channel set up the wrong way round is turned round for you, and a stick already taken is named on the step.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 630, w: 860, d: '16 December', t: 'Career: Tree Line counts flying between any two trees side by side, under their branches, not only a thread through the tightest gaps.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 755, w: 860, d: '17 December', t: 'Tree Line no longer freezes the screen when the lesson starts.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 880, w: 860, d: '17 December', t: 'Throttle mid stops at 0.99. At 1.00 the game would not start again, and now it does.', in: 'b', small: true },
+            { k: 'note', x: 70, y: 1005, w: 860, d: '18 December', t: 'A radio flown through a phone whose browser asks for the desktop site is read on Android\'s layout, so the throttle is on the throttle stick.', in: 'b', small: true }
+          ]
+        },
+        {
+          id: 'c18-p5',
+          label: 'Next',
+          tone: 'paper',
+          layout: ['h', 0.56, 0.03, 'a', 'b'],
+          panels: [
+            { id: 'a', art: 'c18/p5-a', bleed: 'tlr', alt: 'A wide field with one big old oak, a goal on the horizon and paths across the ground.' },
+            {
+              id: 'b',
+              fill: 'paper',
+              fx: [{ k: 'focus', at: [0.5, 0.56], r: [0.46, 0.3], n: 130, alpha: 0.7 }],
+              alt: 'A panel with one line lettered across it: the game will keep building.'
+            }
+          ],
+          words: [
+            { k: 'cap', x: 70, y: 70, w: 440, t: 'Two new places to fly, and a star for every map. Pick one and go for a fly.', in: 'a' },
             { k: 'letter', x: 500, y: 1010, size: 84, rot: -3, max: 820, runs: [['THE GAME WILL ', 'cream']], in: 'b' },
             { k: 'letter', x: 500, y: 1110, size: 84, rot: -3, max: 820, runs: [['KEEP BUILDING.', 'sakura']], in: 'b' },
             { k: 'fly', x: 500, y: 1220, t: 'FLY NOW', name: 'Fly WebFPV', href: 'https://webfpv.org/sim/', in: 'b' }
